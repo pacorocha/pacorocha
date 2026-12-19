@@ -74,6 +74,7 @@ systems integration, and technical communication.
 
 | Project | Description | Technologies |
 |---|---|---|
+| [Taskforge ] (https://github.com/pacorocha/taskforge) | A self-hosted distributed job orchestration platform. | Go | 
 | [Webserver](https://github.com/pacorocha/webserver) | HTTP server implementation from scratch | C++ |
 | [Minishell](https://github.com/pacorocha/minishell) | Unix shell with parsing, pipes and process management | C |
 | [42 Transcendence](https://github.com/pacorocha/42-transcendence) | Full-stack web application | Web technologies |
